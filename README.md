@@ -1,4 +1,4 @@
-# sekiro shadows die twice cheat (CHEAT Table for cheat engine) - Unlimited ammo and HP
+# CHEAT Table for cheat engine for many games
 
 If you wanna find HP offset. Do memory scanning starting from "unknown initial value -> decrease value (get hit) -> repeat 3-4 times -> increase value (heal yourself) -> experiment on those returned memory addresses -> gen a pointermap -> profit!"
 
